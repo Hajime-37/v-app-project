@@ -81,6 +81,7 @@ details{border-bottom:1px solid var(--line);padding:16px 0}
 summary{cursor:pointer;font-weight:700;font-size:17px;min-height:28px}
 details p{color:var(--dim);margin:10px 0 0}
 .upd{font-size:13px;color:var(--dim);margin-top:14px}
+.steps.s4{grid-template-columns:repeat(4,minmax(0,1fr))}@media(max-width:1000px){.steps.s4{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.steps.s4{grid-template-columns:minmax(0,1fr)}}
 .flags{margin-top:6px;font-size:14px;color:var(--dim)}
 </style>
 </head>
@@ -91,8 +92,8 @@ details p{color:var(--dim);margin:10px 0 0}
 <div>
 <h1>V-APP</h1>
 <p class="tag">RENAISSANCE x INFINITE POSSIBILITIES</p>
-<p class="lead">純正ナビの画面が、<br>好きなメーターになる。</p>
-<p>V-APP は、V37 スカイラインと INFINITI Q50・Q60 の純正ナビに入れて使う、無料のメーターアプリです。回転数や出力、G、ハイブリッドの電池まで、見たいメーターを 3 つ選んで下の画面に並べられます。部品の取り付けはいりません。</p>
+<p class="lead">ソフトの力で、<br>あなたの車をハイテクに。</p>
+<p>V-APP は、V37 スカイライン、INFINITI Q50・Q60 を中心に、App Garage 対応ナビにインストールする無料のメーターアプリです。回転数やパワー、G、SOC など、15 種類の数値の中から、表示したいものを 5 つ選ぶことができます。V-APP で、あなた好みのメーターを作りましょう。OBD II ドングルは不要です。導入は FAT32 形式の USB-A で行います。</p>
 <a class="btn" href="#start">はじめかた</a><a class="btn g" href="#demo">デモを見る</a>
 </div>
 <div><img class="shot" src="img/hero.png" alt="V-APP のメーター画面。左から回転数、車速、ハイブリッド電池の 3 連メーター"><p class="cap">350GT HYBRID での表示（記録した走行を再生したデモ）</p></div>
@@ -100,29 +101,31 @@ details p{color:var(--dim);margin:10px 0 0}
 
 <section id="what" class="b"><div class="w">
 <h2>できること</h2>
-<p class="sub">ナビの下の画面に V-APP を開くだけ。走りながら、いつもは見えない車の様子が見えるようになります。</p>
+<p class="sub">あなたのスカイライン、下画面が暇していませんか？<br>V-APP は、車両信号を基にした値から、ドライブに役立つ数字を可視化します。</p>
 <div class="feat">
-<div><img class="shot" src="img/picker.png" alt="15 種類のメーターから選ぶ画面"><h3>見たいメーターを、自分で選べる</h3><p>エンジンの回転数、出力、トルク、燃費、水温、G など 15 種類から、好きな 3 つを並べられます。停車中にメーターをタップすれば、いつでも入れ替えられます。</p></div>
-<div><img class="shot" src="img/hero.png" alt="ハイブリッドの電池を表示した画面"><h3>ハイブリッドの電池と回生が見える</h3><p>ハイブリッド車では、電池の残りや、減速で電気を取り戻している様子もメーターで見られます。静かに燃費よく走る楽しみが増えます。</p></div>
-<div><img class="shot" src="img/gforce.png" alt="G ボールを表示した画面"><h3>加速やコーナーの G を感じる</h3><p>前後・左右にかかる力をボールの動きで見せます。峠や高速で、自分の走りが目に見えるようになります。</p></div>
-<div><img class="shot" src="img/boot.png" alt="V37 の横顔の線が光る起動画面"><h3>車に合わせて、自動で準備</h3><p>入れるだけで、あなたの車がハイブリッドかターボか、4WD かを見分けて、合ったメーターを出します。走りの記録も自動で残り、USB で取り出せます。</p></div>
+<div><img class="shot" src="img/picker.png" alt="15 種類のメーターから選ぶ画面"><h3>好きなメーターを選ぼう</h3><p>エンジンの回転数、出力、トルク、燃費、水温、G など 15 種類から、好きなものを並べられます。ドライブの状況に応じて、いつでも入れ替えられます。</p></div>
+<div><img class="shot" src="img/hero.png" alt="ハイブリッドの電池を表示した画面"><h3>あなたのハイブリッドをより魅力的に</h3><p>HEV 車では、SOC や回生を可視化します。これにより、さらなる燃費運転のコツを得る助けとなるでしょう。</p></div>
+<div><img class="shot" src="img/gforce.png" alt="G ボールを表示した画面"><h3>もっとうまく運転したいですか？</h3><p>前後・左右にかかる G を点と線で表示します。ワインディングやサーキットだけではなく、街中でもあなたのドライブが一目でわかるでしょう。</p></div>
+<div><img class="shot" src="img/boost.png" alt="3.0t 用の油圧・出力・ブーストのメーター"><h3>パワートレインに合わせた表示機能</h3><p>App Garage に対応した車種・グレードは多岐にわたります。アプリが起動すると、あなたの車のパワートレインとグレードを見分けます。たとえば、ターボ車にはブースト計、4WD 車には前輪への駆動配分メーターが備わります。</p></div>
 </div>
 </div></section>
 
 <section id="demo"><div class="w two">
 <div><video src="img/demo.mp4" controls muted playsinline preload="metadata" poster="img/hero.png" aria-label="V-APP のデモ動画"></video><p class="cap">デモ動画（57 秒、記録した走行の再生）</p></div>
-<div><h2>純正の画面に、なじむデザイン</h2><p class="sub" style="margin:0">背景は夜の地平線、針と目盛りは純正メーターの青に合わせました。起動するたびに、V37 の横顔の線が光ってメーターが現れます。</p></div>
+<div><h2>シンプルで、どこか懐かしい。</h2><p class="sub" style="margin:0">真夜中の地平線をイメージした背景の上に、青いメーターリングが光ります。シンプルで現代的、だけどどこか懐かしさを感じるデザインにしました。</p></div>
 </div></section>
 
 <section id="start" class="b"><div class="w">
 <h2>はじめかた</h2>
-<p class="sub">無料で使えます。ダウンロードと入れ方の案内は Discord で行っています。</p>
-<div class="steps">
-<div><i>1</i><b>対象の車か確かめる</b><p>ナビの下の画面で「APPS」を開き、「App Garage」があれば対象です。2014〜2019 年ごろの車が中心です。</p></div>
-<div><i>2</i><b>Discord に参加する</b><p>V-APP Project の Discord に入り、最新版をダウンロードします。日本語と英語で案内しています。</p></div>
-<div><i>3</i><b>USB で車に入れる</b><p>USB メモリに入れて車に挿し、App Garage から入れます。手順は Discord の「導入方法」にあります。</p></div>
+<p class="sub">このアプリはサポーターの支援により、無料で配布されています。ダウンロード・サポートは Discord の V-APP Project コミュニティで行っています。</p>
+<div class="steps s4">
+<div><i>1</i><b>対応車種か確認する</b><p>純正ナビの下画面に App Garage はありますか？ 対応車種の例：スカイライン、Q50、Q60、Q70、QX50 など（年式・装備によって差があります）。見つかりましたか？ おめでとう、これで V-APP が使えますね 🎉</p></div>
+<div><i>2</i><b>コミュニティに参加する</b><p>V-APP Project の Discord に入り、最新版をダウンロードします。日本語と英語でサポートを行っています。</p></div>
+<div><i>3</i><b>車にインストールする</b><p>USB メモリにアプリをコピーし、App Garage の純正機能である USB 経由のアプリインストールを行います。詳しい手順は Discord をご覧ください。</p></div>
+<div><i>4</i><b>コミュニティに貢献する</b><p>このプロジェクトの眼目は、このアプリを通じて、あなたのカーライフを充実させることにあります。積極的にログを共有し、コミュニティランキング（実燃費、走行距離など。今後も追加予定！）にエントリーしましょう。共有いただいたデータは、今後の新機能・サービス改善に活用します。</p></div>
 </div>
-<p style="margin-top:28px"><a class="btn" href="https://discord.gg/eamnCfpmW7">Discord に参加する</a></p>
+<p class="upd">※ 位置情報などの個人情報を収集したり、車を遠隔で操作したりする機能は、本アプリにはありません。ご安心ください。</p>
+<p style="margin-top:20px"><a class="btn" href="https://discord.gg/eamnCfpmW7">Discord に参加する</a></p>
 </div></section>
 
 <section id="cars"><div class="w">
