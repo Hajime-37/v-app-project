@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>V-APP Project</title>
+<link rel="alternate" hreflang="en" href="en.html">
+<link rel="alternate" hreflang="zh-Hans" href="zh.html">
 <meta name="claude:search" content="V-APP Project の公式ホームページ。V37 スカイラインと INFINITI Q50・Q60 の純正ナビで使う無料のメーターアプリ V-APP を、はじめて知る人向けに紹介する。できること、デモ動画、はじめかた、対応車種、コミュニティの数字、今後の展望、よくある質問を、紺色の夜の地平線を背景にしたダークなデザインで見せる。アプリ紹介サイト、ランディングページ。">
 <link rel="icon" href="img/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -82,11 +84,12 @@ summary{cursor:pointer;font-weight:700;font-size:17px;min-height:28px}
 details p{color:var(--dim);margin:10px 0 0}
 .upd{font-size:13px;color:var(--dim);margin-top:14px}
 .steps.s4{grid-template-columns:repeat(4,minmax(0,1fr))}@media(max-width:1000px){.steps.s4{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.steps.s4{grid-template-columns:minmax(0,1fr)}}
+.join{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}@media(max-width:700px){.join{grid-template-columns:minmax(0,1fr)}}.join>div{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:22px}.join b{display:block;font-size:18px;margin-bottom:6px}.join p{margin:0 0 14px;color:var(--dim);font-size:15px}.join code{font:600 20px Lexend,sans-serif;color:var(--glow);letter-spacing:.04em}
 .flags{margin-top:6px;font-size:14px;color:var(--dim)}
 </style>
 </head>
 <body>
-<nav><div class="w"><b><img src="img/icon.png" alt="">V-APP</b><a class="o" href="#what">できること</a><a class="o" href="#start">はじめかた</a><a class="o" href="#cars">対応車種</a><a class="o" href="#future">今後の展望</a><a class="o" href="#faq">よくある質問</a><a href="en.html" lang="en">English</a><a href="https://discord.gg/eamnCfpmW7">Discord</a></div></nav>
+<nav><div class="w"><b><img src="img/icon.png" alt="">V-APP</b><a class="o" href="#what">できること</a><a class="o" href="#start">はじめかた</a><a class="o" href="#cars">対応車種</a><a class="o" href="#future">今後の展望</a><a class="o" href="#faq">よくある質問</a><a href="en.html" lang="en">English</a><a href="zh.html" lang="zh-Hans">简体中文</a><a href="#join">コミュニティ</a></div></nav>
 
 <header class="hero"><div class="w">
 <div>
@@ -117,15 +120,18 @@ details p{color:var(--dim);margin:10px 0 0}
 
 <section id="start" class="b"><div class="w">
 <h2>はじめかた</h2>
-<p class="sub">このアプリはサポーターの支援により、無料で配布されています。ダウンロード・サポートは Discord の V-APP Project コミュニティで行っています。</p>
+<p class="sub">このアプリはサポーターの支援により、無料で配布されています。ダウンロード・サポートは V-APP Project のコミュニティ（Discord・WeChat）で行っています。</p>
 <div class="steps s4">
 <div><i>1</i><b>対応車種か確認する</b><p>純正ナビの下画面に App Garage はありますか？ 対応車種の例：スカイライン、Q50、Q60、Q70、QX50 など（年式・装備によって差があります。動作確認済みはスカイライン・Q50・Q60）。見つかりましたか？ おめでとう、これで V-APP が使えますね 🎉</p></div>
-<div><i>2</i><b>コミュニティに参加する</b><p>V-APP Project の Discord に入り、最新版をダウンロードします。日本語と英語でサポートを行っています。</p></div>
-<div><i>3</i><b>車にインストールする</b><p>USB メモリにアプリをコピーし、App Garage の純正機能である USB 経由のアプリインストールを行います。詳しい手順は Discord をご覧ください。</p></div>
+<div><i>2</i><b>コミュニティに参加する</b><p>V-APP Project の Discord か WeChat に参加して、最新版を受け取ります。Discord は日本語と英語、WeChat は中国語圏の方向けです。</p></div>
+<div><i>3</i><b>車にインストールする</b><p>USB メモリにアプリをコピーし、App Garage の純正機能である USB 経由のアプリインストールを行います。詳しい手順はコミュニティでご案内します。</p></div>
 <div><i>4</i><b>コミュニティに貢献する</b><p>このプロジェクトの眼目は、このアプリを通じて、あなたのカーライフを充実させることにあります。積極的にログを共有し、コミュニティランキング（実燃費、走行距離など。今後も追加予定！）にエントリーしましょう。共有いただいたデータは、今後の新機能・サービス改善に活用します。</p></div>
 </div>
 <p class="upd">※ 位置情報などの個人情報を収集したり、車を遠隔で操作したりする機能は、本アプリにはありません。ご安心ください。</p>
-<p style="margin-top:20px"><a class="btn" href="https://discord.gg/eamnCfpmW7">Discord に参加する</a></p>
+<div class="join" id="join">
+<div><b>Discord</b><p>日本語・英語でサポートしています。最新版のダウンロード、導入方法、ログの共有、ランキングはこちら。</p><a class="btn" href="https://discord.gg/eamnCfpmW7">Discord に参加する</a></div>
+<div><b>WeChat</b><p>中国語圏の方向けのグループです。下の ID を追加して、メッセージで連絡してください。グループに招待します。</p><p>WeChat ID：<code>Daifuku_Ram</code></p></div>
+</div>
 </div></section>
 
 <section id="cars"><div class="w">
@@ -149,7 +155,7 @@ details p{color:var(--dim);margin:10px 0 0}
 
 <section id="community" class="b"><div class="w">
 <h2>世界のオーナーと一緒に作っています</h2>
-<p class="sub">V-APP は、オーナーが集まる Discord で配布し、走った記録を返してもらいながら育てています。2026 年 12 月 16 日に配布を始めました。</p>
+<p class="sub">V-APP は、オーナーが集まる Discord と WeChat のコミュニティで配布し、走った記録を返してもらいながら育てています。2026 年 12 月 16 日に配布を始めました。</p>
 <div class="nums">
 <div><strong id="n-members">162</strong><span>Discord の参加者</span></div>
 <div><strong id="n-countries">5+</strong><span>テスターのいる国</span></div>
