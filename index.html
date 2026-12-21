@@ -152,11 +152,10 @@ details p{color:var(--dim);margin:10px 0 0}
 <p class="sub">V-APP は、オーナーが集まる Discord で配布し、走った記録を返してもらいながら育てています。2026 年 12 月 16 日に配布を始めました。</p>
 <div class="nums">
 <div><strong id="n-members">162</strong><span>Discord の参加者</span></div>
-<div><strong id="n-countries">5</strong><span>テスターのいる国</span></div>
+<div><strong id="n-countries">5+</strong><span>テスターのいる国</span></div>
 <div><strong id="n-cars">6</strong><span>実車で確かめた車種</span></div>
 <div><strong id="n-dials">15</strong><span>選べるメーター</span></div>
 </div>
-<p class="flags" id="n-country-list">日本・米国・中国・ジョージア・フィンランド</p>
 <p class="upd" id="n-updated">12/21 時点</p>
 </div></section>
 
@@ -189,7 +188,6 @@ const set=(id,v)=>{const e=document.getElementById(id);if(e&&v!=null)e.textConte
 fetch('stats.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(s=>{
 if(!s)return;
 set('n-members',s.members);
-if(Array.isArray(s.countries)){set('n-countries',s.countries.length);set('n-country-list',s.countries.join('・'))}
 set('n-cars',s.cars_confirmed);
 if(s.updated)set('n-updated',s.updated+' 時点');
 }).catch(()=>{});

@@ -153,11 +153,10 @@ details p{color:var(--dim);margin:10px 0 0}
 <p class="sub">V-APP is shared on a Discord where owners meet, and it grows from the drive logs they send back. Distribution started on December 16, 2026.</p>
 <div class="nums">
 <div><strong id="n-members">165</strong><span>Discord members</span></div>
-<div><strong id="n-countries">5</strong><span>Countries with testers</span></div>
+<div><strong id="n-countries">5+</strong><span>Countries with testers</span></div>
 <div><strong id="n-cars">6</strong><span>Cars confirmed</span></div>
 <div><strong id="n-dials">15</strong><span>Gauges to choose from</span></div>
 </div>
-<p class="flags" id="n-country-list">Japan, United States, China, Georgia, Finland</p>
 <p class="upd" id="n-updated">As of Dec 21</p>
 </div></section>
 
@@ -187,11 +186,9 @@ details p{color:var(--dim);margin:10px 0 0}
 <script>
 {
 const set=(id,v)=>{const e=document.getElementById(id);if(e&&v!=null)e.textContent=v};
-const EN={"日本":"Japan","米国":"United States","中国":"China","ジョージア":"Georgia","フィンランド":"Finland"};
 fetch('stats.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(s=>{
 if(!s)return;
 set('n-members',s.members);
-if(Array.isArray(s.countries)){set('n-countries',s.countries.length);set('n-country-list',(s.countries_en||s.countries.map(c=>EN[c]||c)).join(', '))}
 set('n-cars',s.cars_confirmed);
 if(s.updated){const d=new Date(s.updated.replace(/\//g,'-')+'T00:00:00');if(!isNaN(d))set('n-updated','As of '+d.toLocaleDateString('en-US',{month:'short',day:'numeric'}))}
 }).catch(()=>{});
