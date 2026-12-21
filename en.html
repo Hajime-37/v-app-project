@@ -94,7 +94,7 @@ details p{color:var(--dim);margin:10px 0 0}
 <h1>V-APP</h1>
 <p class="tag">RENAISSANCE x INFINITE POSSIBILITIES</p>
 <p class="lead">Your car, high-tech again.<br>Powered by software.</p>
-<p>V-APP is a free gauge app you install on App Garage-equipped infotainment, mainly on the Nissan Skyline V37 and INFINITI Q50 and Q60. Pick 5 of 15 readouts, including RPM, power, G-force and hybrid battery charge, and build the gauge cluster you want. No OBD-II dongle needed. You install it from a FAT32-formatted USB-A drive.</p>
+<p>V-APP is a free gauge app you install on App Garage-equipped infotainment, mainly on the Nissan Skyline V37 and INFINITI Q50 and Q60. Pick 5 of 15 readouts, including RPM, power, G-force and hybrid battery charge (SOC), and build the gauge cluster you want. No OBD-II dongle needed. You install it from a FAT32-formatted USB-A drive.</p>
 <a class="btn" href="#start">Get started</a><a class="btn g" href="#demo">Watch the demo</a>
 </div>
 <div><img class="shot" src="img/hero.png" alt="V-APP gauges: RPM, speed and hybrid battery"><p class="cap">Skyline 350GT HYBRID (demo replaying a recorded drive)</p></div>
@@ -105,8 +105,8 @@ details p{color:var(--dim);margin:10px 0 0}
 <p class="sub">Is your lower screen just sitting there?<br>V-APP turns your car's own signals into numbers that make every drive more useful.</p>
 <div class="feat">
 <div><img class="shot" src="img/picker.png" alt="Screen for choosing from 15 gauges"><h3>Choose your gauges</h3><p>Pick from 15 readouts such as RPM, power, torque, fuel economy, coolant temperature and G-force. Swap them any time to suit the drive.</p></div>
-<div><img class="shot" src="img/hero.png" alt="Hybrid battery gauge"><h3>Get more out of your hybrid</h3><p>On hybrids, V-APP shows battery charge and regeneration, helping you learn the knack of driving for economy.</p></div>
-<div><img class="shot" src="img/gforce.png" alt="G-force display"><h3>Want to drive better?</h3><p>See longitudinal and lateral G-forces at a glance, whether you're on a mountain road, at the track or just driving around town.</p></div>
+<div><img class="shot" src="img/hero.png" alt="Hybrid battery gauge"><h3>Get more out of your hybrid</h3><p>On hybrids, V-APP shows battery charge (SOC) and regeneration, helping you learn the knack of driving for economy.</p></div>
+<div><img class="shot" src="img/gforce.png" alt="G-force display"><h3>Want to drive better?</h3><p>See longitudinal and lateral G-forces as a dot, with peak values joined by a line, whether you're on a mountain road, at the track or just driving around town.</p></div>
 <div><img class="shot" src="img/boost.png" alt="Oil pressure, power and boost gauges for the 3.0t"><h3>Gauges that fit your powertrain</h3><p>App Garage covers many models and trims. When V-APP starts, it recognises your car's powertrain and trim. Turbo cars get a boost gauge, and AWD cars get a front-axle torque split gauge.</p></div>
 </div>
 </div></section>
@@ -118,9 +118,9 @@ details p{color:var(--dim);margin:10px 0 0}
 
 <section id="start" class="b"><div class="w">
 <h2>Get started</h2>
-<p class="sub">V-APP is free. Downloads and support are in the V-APP Project community on Discord.</p>
+<p class="sub">V-APP is free, thanks to our supporters. Downloads and support are in the V-APP Project community on Discord.</p>
 <div class="steps s4">
-<div><i>1</i><b>Check your car</b><p>Is there an App Garage icon on the lower screen of your infotainment? It's found on cars such as the Skyline, Q50, Q60, Q70 and QX50, depending on year and equipment. Found it? Congratulations, you can use V-APP 🎉</p></div>
+<div><i>1</i><b>Check your car</b><p>Is there an App Garage icon on the lower screen of your infotainment? It's found on cars such as the Skyline, Q50, Q60, Q70 and QX50, depending on year and equipment (tested so far on the Skyline, Q50 and Q60). Found it? Congratulations, you can use V-APP 🎉</p></div>
 <div><i>2</i><b>Join the community</b><p>Join the V-APP Project Discord and download the latest version. Support is available in English and Japanese.</p></div>
 <div><i>3</i><b>Install it in your car</b><p>Copy the app to a USB drive and install it with App Garage's built-in USB app install. Step-by-step instructions are on Discord.</p></div>
 <div><i>4</i><b>Give back to the community</b><p>The whole point of this project is to make your life with your car richer. Share your logs and enter the community rankings (real-world fuel economy, distance and more to come). The logs you share help shape new features and improvements.</p></div>
@@ -141,7 +141,10 @@ details p{color:var(--dim);margin:10px 0 0}
 <tr><td>Q50 2.0t (China)</td><td>2.0 turbo</td><td class="ok">Confirmed</td></tr>
 <tr><td>Q50 3.7 (China)</td><td>3.7 V6</td><td class="ok">Confirmed</td></tr>
 <tr><td>Q60 3.0t (US)</td><td>3.0 V6 twin-turbo</td><td class="ok">Confirmed</td></tr>
-<tr><td>Skyline 400R / Red Sport 400</td><td>3.0 V6 twin-turbo</td><td class="est">Looking for logs</td></tr>
+<tr><td>Red Sport 400 / Skyline 400R</td><td>3.0 V6 twin-turbo (high output)</td><td class="est">Untested, testers wanted</td></tr>
+<tr><td>QX50</td><td>2.0 VC-Turbo</td><td class="est">Untested, testers wanted</td></tr>
+<tr><td>Q50 2.2d</td><td>2.2 diesel</td><td class="est">Untested, testers wanted</td></tr>
+<tr><td>Q70 5.6</td><td>5.6 V8</td><td class="est">Untested, testers wanted</td></tr>
 </tbody></table></div>
 </div></section>
 
@@ -170,7 +173,7 @@ details p{color:var(--dim);margin:10px 0 0}
 
 <section id="faq" class="b"><div class="w">
 <h2>FAQ</h2>
-<details><summary>Does it cost anything?</summary><p>No. The gauges and logging are free. Optional tips for supporters are planned.</p></details>
+<details><summary>Does it cost anything?</summary><p>No. The gauges and logging are free. Development is backed by supporters who chip in with optional tips.</p></details>
 <details><summary>Can it harm my car?</summary><p>The public version only reads the signals your car already broadcasts, to display and log them. It does not change any car settings or software. Changing gauges and settings is only possible while stopped.</p></details>
 <details><summary>Are the numbers accurate?</summary><p>Values the car sends are shown as they are. Calculated values, such as boost, carry an "EST" mark so you can tell them apart from measured ones.</p></details>
 <details><summary>Does it record my location?</summary><p>No. Logs contain no location data.</p></details>
