@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>V-APP Project</title>
-<meta name="claude:search" content="V-APP Project のホームページ。V37 スカイラインと Infiniti Q50・Q60 の純正ナビで動く、非公式のメーターアプリ V-APP を紹介するページ。画面写真、デモ動画、対応車種、テスターのコミュニティと開発の進め方を、紺色の夜の地平線を背景にしたダークなデザインで見せる。アプリ紹介サイト、ランディングページ。">
+<meta name="claude:search" content="V-APP Project の公式ホームページ。V37 スカイラインと INFINITI Q50・Q60 の純正ナビで使う無料のメーターアプリ V-APP を、はじめて知る人向けに紹介する。できること、デモ動画、はじめかた、対応車種、コミュニティの数字、よくある質問を、紺色の夜の地平線を背景にしたダークなデザインで見せる。アプリ紹介サイト、ランディングページ。">
 <link rel="icon" href="img/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
@@ -70,52 +70,64 @@ footer{padding:40px 0 60px;border-top:1px solid var(--line);color:var(--dim);fon
 footer p{margin:4px 0}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
+
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}}
+.steps div{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:22px}
+.steps i{font:300 30px Lexend,sans-serif;font-style:normal;color:var(--glow);display:block;margin-bottom:6px}
+.steps b{display:block;font-size:17px;margin-bottom:6px}
+.steps p{margin:0;color:var(--dim);font-size:15px}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{cursor:pointer;font-weight:700;font-size:17px;min-height:28px}
+details p{color:var(--dim);margin:10px 0 0}
+.upd{font-size:13px;color:var(--dim);margin-top:14px}
+.flags{margin-top:6px;font-size:14px;color:var(--dim)}
 </style>
 </head>
 <body>
-<nav><div class="w"><b><img src="img/icon.png" alt="">V-APP</b><a class="o" href="#features">機能</a><a class="o" href="#cars">対応車種</a><a class="o" href="#community">コミュニティ</a><a href="https://discord.gg/eamnCfpmW7">Discord</a></div></nav>
+<nav><div class="w"><b><img src="img/icon.png" alt="">V-APP</b><a class="o" href="#what">できること</a><a class="o" href="#start">はじめかた</a><a class="o" href="#cars">対応車種</a><a class="o" href="#faq">よくある質問</a><a href="https://discord.gg/eamnCfpmW7">Discord</a></div></nav>
 
 <header class="hero"><div class="w">
 <div>
 <h1>V-APP</h1>
 <p class="tag">RENAISSANCE x INFINITE POSSIBILITIES</p>
-<p class="lead">まだ乗り続けたくなる存在へ。</p>
-<p>V-APP は、V37 スカイラインと INFINITI Q50・Q60 の純正ナビ（App Garage）で動く、非公式のメーターアプリです。車が流している信号を読み取り、回転数・出力・トルク・G・ハイブリッドの電池まで、好きなメーターを 3 連で表示して記録します。</p>
-<a class="btn" href="https://discord.gg/eamnCfpmW7">Discord に参加する</a><a class="btn g" href="#demo">デモを見る</a>
+<p class="lead">純正ナビの画面が、<br>好きなメーターになる。</p>
+<p>V-APP は、V37 スカイラインと INFINITI Q50・Q60 の純正ナビに入れて使う、無料のメーターアプリです。回転数や出力、G、ハイブリッドの電池まで、見たいメーターを 3 つ選んで下の画面に並べられます。部品の取り付けはいりません。</p>
+<a class="btn" href="#start">はじめかた</a><a class="btn g" href="#demo">デモを見る</a>
 </div>
-<div><img class="shot" src="img/hero.png" alt="V-APP のメーター画面。左から回転数、車速、ハイブリッド電池の 3 連メーター"><p class="cap">350GT HYBRID の画面（記録した走行を再生したデモ）</p></div>
+<div><img class="shot" src="img/hero.png" alt="V-APP のメーター画面。左から回転数、車速、ハイブリッド電池の 3 連メーター"><p class="cap">350GT HYBRID での表示（記録した走行を再生したデモ）</p></div>
 </div></header>
 
-<section class="b"><div class="w">
-<h2>はじめて 1 週間で、3 か国のオーナーが集まりました</h2>
-<p class="sub">2026 年 12 月 16 日にテスター版の配布を始め、実車の記録を受け取っては直す、を毎日くり返しています。</p>
-<div class="nums">
-<div><strong>162</strong><span>Discord の参加者（12/20）</span></div>
-<div><strong>3</strong><span>テスターのいる国（日本・米国・中国）</span></div>
-<div><strong>4</strong><span>配布開始から 4 日間の更新回数</span></div>
-<div><strong>15</strong><span>選べるメーターの種類</span></div>
-</div>
-</div></section>
-
-<section id="features"><div class="w">
+<section id="what" class="b"><div class="w">
 <h2>できること</h2>
-<p class="sub">機能は「メーターを自由に選ぶ」「車種を見分ける」「走りを記録する」の 3 つに絞っています。</p>
+<p class="sub">ナビの下の画面に V-APP を開くだけ。走りながら、いつもは見えない車の様子が見えるようになります。</p>
 <div class="feat">
-<div><img class="shot" src="img/picker.png" alt="15 種類のメーターから選ぶ画面"><h3>15 種類から、好きなメーターを 3 つ</h3><p>停車中にメーターをタップすると、アクセル・出力・トルク・回転数・車速・燃料・G・水温・燃費・ブレーキ・後輪スリップ・ハイブリッドの電池と回生などから選べます。その車で出せないメーターは、最初から並びません。</p></div>
-<div><img class="shot" src="img/gforce.png" alt="G ボールを表示した画面"><h3>車の信号で、なめらかに動く</h3><p>車内のネットワーク（CAN）の信号を 20 ミリ秒ごとに読み、針をなめらかに動かします。CAN が読めない車では、ナビが配る信号に自動で切り替えます。</p></div>
-<div><img class="shot" src="img/boost.png" alt="3.0t 用の油圧・出力・ブーストのメーター"><h3>車種を自動で見分ける</h3><p>ナビの設定値から、ハイブリッド・200GT-t・3.0t・3.7・4WD を見分け、その車に合ったメーターと目盛りを出します。ブーストのような推定値には「EST」の印を付け、実測と区別しています。</p></div>
-<div><img class="shot" src="img/boot.png" alt="V37 の横顔の線が光る起動画面"><h3>走りをまるごと記録</h3><p>走行中の信号をすべて記録し、USB で取り出せます。テスターから届いた記録を解析して、メーターの式や車種の見分け方を直しています。位置情報は記録しません。</p></div>
+<div><img class="shot" src="img/picker.png" alt="15 種類のメーターから選ぶ画面"><h3>見たいメーターを、自分で選べる</h3><p>エンジンの回転数、出力、トルク、燃費、水温、G など 15 種類から、好きな 3 つを並べられます。停車中にメーターをタップすれば、いつでも入れ替えられます。</p></div>
+<div><img class="shot" src="img/hero.png" alt="ハイブリッドの電池を表示した画面"><h3>ハイブリッドの電池と回生が見える</h3><p>ハイブリッド車では、電池の残りや、減速で電気を取り戻している様子もメーターで見られます。静かに燃費よく走る楽しみが増えます。</p></div>
+<div><img class="shot" src="img/gforce.png" alt="G ボールを表示した画面"><h3>加速やコーナーの G を感じる</h3><p>前後・左右にかかる力をボールの動きで見せます。峠や高速で、自分の走りが目に見えるようになります。</p></div>
+<div><img class="shot" src="img/boot.png" alt="V37 の横顔の線が光る起動画面"><h3>車に合わせて、自動で準備</h3><p>入れるだけで、あなたの車がハイブリッドかターボか、4WD かを見分けて、合ったメーターを出します。走りの記録も自動で残り、USB で取り出せます。</p></div>
 </div>
 </div></section>
 
-<section id="demo" class="b"><div class="w two">
+<section id="demo"><div class="w two">
 <div><video src="img/demo.mp4" controls muted playsinline preload="metadata" poster="img/hero.png" aria-label="V-APP のデモ動画"></video><p class="cap">デモ動画（57 秒、記録した走行の再生）</p></div>
-<div><h2>純正の画面に、なじむように</h2><p class="sub" style="margin:0">背景は夜の地平線、針と目盛りは純正メーターの青に合わせました。起動するたびに、V37 の横顔の線が光ってメーターが現れます。シフトランプは回転数に合わせて 9 灯が点きます。</p></div>
+<div><h2>純正の画面に、なじむデザイン</h2><p class="sub" style="margin:0">背景は夜の地平線、針と目盛りは純正メーターの青に合わせました。起動するたびに、V37 の横顔の線が光ってメーターが現れます。</p></div>
+</div></section>
+
+<section id="start" class="b"><div class="w">
+<h2>はじめかた</h2>
+<p class="sub">無料で使えます。ダウンロードと入れ方の案内は Discord で行っています。</p>
+<div class="steps">
+<div><i>1</i><b>対象の車か確かめる</b><p>ナビの下の画面で「APPS」を開き、「App Garage」があれば対象です。2014〜2019 年ごろの車が中心です。</p></div>
+<div><i>2</i><b>Discord に参加する</b><p>V-APP Project の Discord に入り、最新版をダウンロードします。日本語と英語で案内しています。</p></div>
+<div><i>3</i><b>USB で車に入れる</b><p>USB メモリに入れて車に挿し、App Garage から入れます。手順は Discord の「導入方法」にあります。</p></div>
+</div>
+<p style="margin-top:28px"><a class="btn" href="https://discord.gg/eamnCfpmW7">Discord に参加する</a></p>
 </div></section>
 
 <section id="cars"><div class="w">
 <h2>対応車種</h2>
-<p class="sub">下の画面の APPS に「App Garage」がある車が対象です。テスターの実車で確かめた車種と、記録待ちの車種があります。</p>
+<p class="sub">オーナーの実車で動作を確かめた車種です。ほかの車種も、記録を送ってもらいながら対応を広げています。</p>
 <div class="scroll"><table>
 <thead><tr><th>車種</th><th>エンジン</th><th>状況</th></tr></thead>
 <tbody>
@@ -130,37 +142,42 @@ html{scroll-behavior:smooth;scroll-padding-top:72px}
 </div></section>
 
 <section id="community" class="b"><div class="w">
-<h2>オーナーと一緒に作る</h2>
-<p class="sub">V-APP は、オーナーが集まる Discord で配布し、走った記録を返してもらいながら育てています。中国のオーナーとは WeChat でつながっています。</p>
-<div class="flow">
-<div><b>配る</b><p>新しい版を Discord で配布。日本語と英語でリリースノートを出します。</p></div>
-<div><b>走る</b><p>テスターが自分の車で走り、記録を USB で取り出して投稿します。</p></div>
-<div><b>解析する</b><p>届いた記録から信号の意味を調べ、メーターの式や車種の見分け方を確かめます。</p></div>
-<div><b>直す</b><p>見つけた問題は一つずつ記録して直し、次の版に入れます。</p></div>
+<h2>世界のオーナーと一緒に作っています</h2>
+<p class="sub">V-APP は、オーナーが集まる Discord で配布し、走った記録を返してもらいながら育てています。2026 年 12 月 16 日に配布を始めました。</p>
+<div class="nums">
+<div><strong id="n-members">162</strong><span>Discord の参加者</span></div>
+<div><strong id="n-countries">5</strong><span>テスターのいる国</span></div>
+<div><strong id="n-cars">6</strong><span>実車で確かめた車種</span></div>
+<div><strong id="n-dials">15</strong><span>選べるメーター</span></div>
 </div>
-<h3 style="margin:48px 0 8px;font-size:19px">これまでの歩み</h3>
-<ul class="tl">
-<li><time>12/16</time><span>テスター版 0.1.0 を配布開始。英語のチャンネルも用意</span></li>
-<li><time>12/17</time><span>0.1.1。米国 Reddit で紹介、中国のオーナーとは WeChat で</span></li>
-<li><time>12/18</time><span>0.1.2。中国の Q50 2.0t・3.7 に対応</span></li>
-<li><time>12/19</time><span>0.1.3。米国の Q60 3.0t に対応し、油圧とブーストのメーターを追加</span></li>
-<li><time>12/20</time><span>燃費・走行距離・0-100 の月間ランキングを準備中</span></li>
-</ul>
+<p class="flags" id="n-country-list">日本・米国・中国・ジョージア・フィンランド</p>
+<p class="upd" id="n-updated">12/21 時点</p>
 </div></section>
 
-<section><div class="w">
-<h2>大切にしていること</h2>
-<div class="pol">
-<div><h3>配布版は、車を書き換えない</h3><p>配布版は、車の信号を読んで表示・記録するだけです。車の設定やプログラムは変えません。</p></div>
-<div><h3>運転のじゃまをしない</h3><p>メーターの切り替えや設定は、停車中だけにしています。</p></div>
-<div><h3>推定は推定として</h3><p>車が送る値はそのまま使い、計算で出した値には「EST」を付けて、実測と混ぜません。</p></div>
-</div>
-<p style="margin-top:48px"><a class="btn" href="https://discord.gg/eamnCfpmW7">Discord に参加する</a></p>
+<section id="faq"><div class="w">
+<h2>よくある質問</h2>
+<details><summary>お金はかかりますか？</summary><p>かかりません。メーターと記録の機能は無料です。応援してくれる方向けに、任意のチップの仕組みを用意する予定です。</p></details>
+<details><summary>車に悪い影響はありませんか？</summary><p>配布版は、車が流している信号を読んで表示・記録するだけで、車の設定やプログラムは書き換えません。メーターの切り替えや設定は停車中だけにしています。</p></details>
+<details><summary>表示される値は正確ですか？</summary><p>車が送ってくる値はそのまま表示します。ブーストなど計算で出している値には「EST」の印を付けて、実測と区別しています。</p></details>
+<details><summary>位置情報は記録されますか？</summary><p>されません。記録には位置情報を入れていません。</p></details>
+<details><summary>日本以外の車でも使えますか？</summary><p>App Garage のある INFINITI Q50・Q60 などで動いています。英語の案内もあります。中国のオーナーは WeChat のグループで参加しています。</p></details>
 </div></section>
 
 <footer><div class="w">
-<p>V-APP Project　作者：だいふく</p>
-<p>V-APP は個人による非公式のアプリです。日産自動車株式会社および INFINITI とは関係ありません。スカイライン、INFINITI、Q50、Q60 は各社の商標です。</p>
+<p>&copy; V-APP Project 2026</p>
+<p>V-APP は非公式のアプリです。日産自動車株式会社および INFINITI とは関係ありません。スカイライン、INFINITI、Q50、Q60 は各社の商標です。</p>
 </div></footer>
+<script>
+{
+const set=(id,v)=>{const e=document.getElementById(id);if(e&&v!=null)e.textContent=v};
+fetch('stats.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(s=>{
+if(!s)return;
+set('n-members',s.members);
+if(Array.isArray(s.countries)){set('n-countries',s.countries.length);set('n-country-list',s.countries.join('・'))}
+set('n-cars',s.cars_confirmed);
+if(s.updated)set('n-updated',s.updated+' 時点');
+}).catch(()=>{});
+}
+</script>
 </body>
 </html>
